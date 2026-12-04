@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:59:31.053617+00:00",
+  "generatedAt": "2026-12-04T15:55:08.664604+00:00",
   "coverage": "Öffentlich verfügbare DLR-/PS-Info-Meldungen und BVL-Fachmeldungen. Kein Zugriff auf kostenpflichtige Informationsdienste; keine Vollständigkeitsgarantie.",
   "sources": [
     {
       "id": "dlr",
       "name": "DLR Rheinland-Pfalz · Weinbau",
       "home": "https://www.dlr-rheinpfalz.rlp.de/",
-      "checkedAt": "2026-12-03T08:59:31.053617+00:00",
-      "ok": false,
-      "lastSuccessAt": "2026-12-02T04:26:05.830464+00:00",
-      "error": "TimeoutError: The read operation timed out"
+      "checkedAt": "2026-12-04T15:55:08.664604+00:00",
+      "ok": true,
+      "lastSuccessAt": "2026-12-04T15:55:08.664604+00:00",
+      "error": null
     },
     {
       "id": "dlr-bio",
       "name": "DLR Rheinland-Pfalz · Ökoweinbau",
       "home": "https://www.oekolandbau.rlp.de/",
-      "checkedAt": "2026-12-03T08:59:31.053617+00:00",
+      "checkedAt": "2026-12-04T15:55:08.664604+00:00",
       "ok": true,
-      "lastSuccessAt": "2026-12-03T08:59:31.053617+00:00",
+      "lastSuccessAt": "2026-12-04T15:55:08.664604+00:00",
       "error": null
     },
     {
       "id": "psinfo",
       "name": "PS Info Weinbau · DLR Rheinpfalz",
       "home": "https://weinbau.pflanzenschutz-information.de/",
-      "checkedAt": "2026-12-03T08:59:31.053617+00:00",
+      "checkedAt": "2026-12-04T15:55:08.664604+00:00",
       "ok": true,
-      "lastSuccessAt": "2026-12-03T08:59:31.053617+00:00",
+      "lastSuccessAt": "2026-12-04T15:55:08.664604+00:00",
       "error": null
     },
     {
       "id": "bvl",
       "name": "BVL · Fachmeldungen",
       "home": "https://www.bvl.bund.de/DE/Arbeitsbereiche/04_Pflanzenschutzmittel/psm_node.html",
-      "checkedAt": "2026-12-03T08:59:31.053617+00:00",
+      "checkedAt": "2026-12-04T15:55:08.664604+00:00",
       "ok": true,
-      "lastSuccessAt": "2026-12-03T08:59:31.053617+00:00",
+      "lastSuccessAt": "2026-12-04T15:55:08.664604+00:00",
       "error": null
     }
   ],
@@ -173,23 +173,6 @@
       ],
       "category": "Rebschutz & Schadbilder",
       "impact": "Die neue Fachmeldung mit Entwicklungsstand und Befall im eigenen Wingert abgleichen; konkrete Maßnahmen der Originalquelle entnehmen.",
-      "bioStatus": "BIO-Anwendbarkeit gesondert anhand der aktuellen Öko-Vorgaben prüfen.",
-      "modeNote": "Allgemeine Fachinformation; die Zuordnung ist keine Zulassungs- oder BIO-Freigabe.",
-      "firstSeenAt": "2026-10-30T17:28:28.214999+00:00"
-    },
-    {
-      "id": "69a72b1f3cce2b0fdf98bf05",
-      "sourceId": "psinfo",
-      "source": "PS Info Weinbau · DLR Rheinpfalz",
-      "title": "Neue Zulassungen, Zulassungserweiterungen und Namensänderung im BVL-Update vom 05.08.2026",
-      "publishedAt": "2026-09-04",
-      "url": "https://www.pflanzenschutz-information.de/ticker?nr=3232",
-      "modes": [
-        "bio",
-        "konventionell"
-      ],
-      "category": "Zulassung & Fristen",
-      "impact": "Vor dem nächsten Einsatz die betroffenen Weinbau-Anwendungen, Fristen und Auflagen in der Originalmeldung prüfen.",
       "bioStatus": "BIO-Anwendbarkeit gesondert anhand der aktuellen Öko-Vorgaben prüfen.",
       "modeNote": "Allgemeine Fachinformation; die Zuordnung ist keine Zulassungs- oder BIO-Freigabe.",
       "firstSeenAt": "2026-10-30T17:28:28.214999+00:00"
