@@ -1,46 +1,80 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T14:18:57.973776+00:00",
+  "generatedAt": "2026-12-18T13:49:51.237521+00:00",
   "coverage": "Öffentlich verfügbare DLR-/PS-Info-Meldungen und BVL-Fachmeldungen. Kein Zugriff auf kostenpflichtige Informationsdienste; keine Vollständigkeitsgarantie.",
   "sources": [
     {
       "id": "dlr",
       "name": "DLR Rheinland-Pfalz · Weinbau",
       "home": "https://www.dlr-rheinpfalz.rlp.de/",
-      "checkedAt": "2026-12-17T14:18:57.973776+00:00",
+      "checkedAt": "2026-12-18T13:49:51.237521+00:00",
       "ok": true,
-      "lastSuccessAt": "2026-12-17T14:18:57.973776+00:00",
+      "lastSuccessAt": "2026-12-18T13:49:51.237521+00:00",
       "error": null
     },
     {
       "id": "dlr-bio",
       "name": "DLR Rheinland-Pfalz · Ökoweinbau",
       "home": "https://www.oekolandbau.rlp.de/",
-      "checkedAt": "2026-12-17T14:18:57.973776+00:00",
+      "checkedAt": "2026-12-18T13:49:51.237521+00:00",
       "ok": true,
-      "lastSuccessAt": "2026-12-17T14:18:57.973776+00:00",
+      "lastSuccessAt": "2026-12-18T13:49:51.237521+00:00",
       "error": null
     },
     {
       "id": "psinfo",
       "name": "PS Info Weinbau · DLR Rheinpfalz",
       "home": "https://weinbau.pflanzenschutz-information.de/",
-      "checkedAt": "2026-12-17T14:18:57.973776+00:00",
+      "checkedAt": "2026-12-18T13:49:51.237521+00:00",
       "ok": true,
-      "lastSuccessAt": "2026-12-17T14:18:57.973776+00:00",
+      "lastSuccessAt": "2026-12-18T13:49:51.237521+00:00",
       "error": null
     },
     {
       "id": "bvl",
       "name": "BVL · Fachmeldungen",
       "home": "https://www.bvl.bund.de/DE/Arbeitsbereiche/04_Pflanzenschutzmittel/psm_node.html",
-      "checkedAt": "2026-12-17T14:18:57.973776+00:00",
+      "checkedAt": "2026-12-18T13:49:51.237521+00:00",
       "ok": true,
-      "lastSuccessAt": "2026-12-17T14:18:57.973776+00:00",
+      "lastSuccessAt": "2026-12-18T13:49:51.237521+00:00",
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "081416c0aee3d51b2666afe0",
+      "sourceId": "dlr",
+      "source": "DLR Rheinland-Pfalz · Weinbau",
+      "title": "2026-35_1 Rebschutz- und Weinbauinformationsdienst Pfalz 18.12.2026",
+      "publishedAt": "2026-12-18",
+      "url": "https://www.dlr.rlp.de/Internet/global/themen.nsf/EB865D599376DB81C12586C700399C1E/745B6BE480487427C1258ED1004452B2",
+      "modes": [
+        "bio",
+        "konventionell"
+      ],
+      "category": "Rebschutz & Schadbilder",
+      "impact": "Die neue Fachmeldung mit Entwicklungsstand und Befall im eigenen Wingert abgleichen; konkrete Maßnahmen der Originalquelle entnehmen.",
+      "bioStatus": "BIO-Anwendbarkeit gesondert anhand der aktuellen Öko-Vorgaben prüfen.",
+      "modeNote": "Allgemeine Fachinformation; die Zuordnung ist keine Zulassungs- oder BIO-Freigabe.",
+      "firstSeenAt": "2026-12-18T13:49:51.237521+00:00"
+    },
+    {
+      "id": "feebbf0827a6789358e56e3d",
+      "sourceId": "dlr",
+      "source": "DLR Rheinland-Pfalz · Weinbau",
+      "title": "2026-35 Rebschutz- und Weinbauinformationsdienst Pfalz 18.12.2026",
+      "publishedAt": "2026-12-18",
+      "url": "https://www.dlr.rlp.de/Internet/global/themen.nsf/EB865D599376DB81C12586C700399C1E/9445F379E270982DC1258ED100442611",
+      "modes": [
+        "bio",
+        "konventionell"
+      ],
+      "category": "Rebschutz & Schadbilder",
+      "impact": "Die neue Fachmeldung mit Entwicklungsstand und Befall im eigenen Wingert abgleichen; konkrete Maßnahmen der Originalquelle entnehmen.",
+      "bioStatus": "BIO-Anwendbarkeit gesondert anhand der aktuellen Öko-Vorgaben prüfen.",
+      "modeNote": "Allgemeine Fachinformation; die Zuordnung ist keine Zulassungs- oder BIO-Freigabe.",
+      "firstSeenAt": "2026-12-18T13:49:51.237521+00:00"
+    },
     {
       "id": "e4346c9ac0d7a5b087930d4f",
       "sourceId": "dlr",
@@ -57,6 +91,23 @@
       "bioStatus": "BIO-Anwendbarkeit gesondert anhand der aktuellen Öko-Vorgaben prüfen.",
       "modeNote": "Allgemeine Fachinformation; die Zuordnung ist keine Zulassungs- oder BIO-Freigabe.",
       "firstSeenAt": "2026-12-12T23:04:11.991812+00:00"
+    },
+    {
+      "id": "1d75dc84f6f1377e69f9444c",
+      "sourceId": "dlr",
+      "source": "DLR Rheinland-Pfalz · Weinbau",
+      "title": "2026-34 Rebschutz- und Weinbauinformationsdienst Pfalz 07.12.2026",
+      "publishedAt": "2026-12-07",
+      "url": "https://www.dlr.rlp.de/Internet/global/themen.nsf/EB865D599376DB81C12586C700399C1E/74B38E10C17B7288C1258ED10043FD5A",
+      "modes": [
+        "bio",
+        "konventionell"
+      ],
+      "category": "Rebschutz & Schadbilder",
+      "impact": "Die neue Fachmeldung mit Entwicklungsstand und Befall im eigenen Wingert abgleichen; konkrete Maßnahmen der Originalquelle entnehmen.",
+      "bioStatus": "BIO-Anwendbarkeit gesondert anhand der aktuellen Öko-Vorgaben prüfen.",
+      "modeNote": "Allgemeine Fachinformation; die Zuordnung ist keine Zulassungs- oder BIO-Freigabe.",
+      "firstSeenAt": "2026-12-18T13:49:51.237521+00:00"
     },
     {
       "id": "2ee8c3fa7ede01c3f1a8fbf5",
